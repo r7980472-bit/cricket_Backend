@@ -2,7 +2,7 @@ import dotenv from 'dotenv'
 dotenv.config()
 
 import mongoose from "mongoose";
-console.log(process.env.MONGO_URL);
+// console.log(process.env.MONGO_URL);
 
 export default async function ConnectDB(){
     try{
