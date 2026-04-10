@@ -1,5 +1,8 @@
+import dns from 'dns';
+dns.setDefaultResultOrder('ipv4first');
 import dotenv from 'dotenv'
 dotenv.config()
+
 import express from 'express'
 import userRouter from './src/Router/userrouter.js'
 import ConnectDB from './src/DB/databse.js'
